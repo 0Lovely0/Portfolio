@@ -1,0 +1,11 @@
+
+[
+  {
+    "role": "Associate Software Engineer",
+    "organisation": "CodeRootz",
+    "startDate": "Jan, 2025",
+    "endDate": "Present",
+    "experiences": ["Build projects in React, Node and Express.js Using Database--> MySQL && MongoDB"],
+    "imageSrc": "history/coderootz.png"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "title": " Todo App",
+    "imageSrc": "project/todo.png",
+    "description": "This is a project made to learn the core jAVAscipt and its a complete todo application that is also connected with signup and login page",
+    "skills": ["HTML", "CSS", "Javascript"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  },
+
+  {
+    "title": "Portfolio",
+    "imageSrc": "project/portfolio.png",
+    "description": "This is a project made to learn the React Components, ContextApi and Props etc. This project define me as a developer that what skills I actually have",
+    "skills": ["HTML-5", "CSS", "React"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  },
+  {
+    "title": "Node and Express.js",
+    "imageSrc": "project/home.png",
+    "description": "This is a project made to learn the core concepts of Node.js and Express.js. In this website the users can post their own houses as a rent for tourists",
+    "skills": ["Express", "Node"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  }
+  
+]
