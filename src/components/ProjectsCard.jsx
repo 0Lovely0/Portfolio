@@ -14,7 +14,6 @@ const ProjectCard = ({ project: { title, imageSrc, description, skills, demo, so
       
       <ul className={styles.skills}>
         {skills.map((skill, id) => (
-          /* FIXED: Changed {} to () to ensure the <li> is actually returned */
           <li key={id} className={styles.skill}>
             {skill}
           </li>

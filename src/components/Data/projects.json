@@ -3,7 +3,7 @@
     "title": "Warehouse Throughput Dashboard",
     "imageSrc": "project/warehouse.png",
     "description": "Designed and developed a responsive WMS throughput dashboard to monitor GRN, Putaway, Picking, and overall warehouse efficiency. Built interactive charts and data tables using React, Next.js, Recharts, and Tailwind CSS, with a Node.js backend for real-time data handling.",
-    "skills": ["HTML", "CSS", "Javascript", "React", "Recharts"],
+    "skills": [""],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   },
@@ -12,7 +12,7 @@
     "title": "E-commerce Platform",
     "imageSrc": "project/ecommerce.png",
     "description": "Developed a full-stack e-commerce web application for ladies’ clothing including suits, sarees, blouses, and kurtas. Built a modern, responsive frontend using Next.js, React, Tailwind CSS, and Framer Motion, with features like product listing, filters, cart management, and order confirmation. Implemented a Node.js + Express backend with MySQL,",
-    "skills": ["HTML-5", "CSS", "Next,jst","Node.js", "MySQL"],
+    "skills": [""],
     "demo": "https://www.example.com",
     "source": "https://github.com/Lovelypandit0/portfolio"
   },
@@ -20,7 +20,7 @@
     "title": "Mini-airbnb",
     "imageSrc": "project/home.png",
     "description": "Build a mini airbnb application in which you can simply add homes for rents and the user can watch the homes and Accommodations.This is a very simple project that shows you the basic understanding of node.js that how can we add html and css by using node.js",
-    "skills": ["Node.js"],
+    "skills": [""],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   }

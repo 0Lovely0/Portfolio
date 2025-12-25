@@ -29,4 +29,4 @@ const Hero = () => {
   );
 };
 
-export default Hero; // Capitalized
+export default Hero; 
