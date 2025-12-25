@@ -1,7 +1,7 @@
-import styles from "./Navbar.module.css";
+import styles from "./navbar.module.css";
 import { useState } from "react";
 import  getImageUrl  from "../utils";
-const Navbar = ()=>{
+const navbar = ()=>{
   const [menuOpen, setMenuopen] =  useState(false);
 return(
   <>
@@ -34,4 +34,4 @@ return(
   </>
 )
 }
-export default Navbar;
+export default navbar;

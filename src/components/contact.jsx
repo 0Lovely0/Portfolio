@@ -1,6 +1,6 @@
-import styles from "./Contact.module.css";
+import styles from "./contact.module.css";
 import getImageUrl from "../utils";
-export const Contact = () => {
+export const contact = () => {
   return (
     <footer id="Contact" className={styles.container} >
       <div className={styles.text}>
@@ -10,21 +10,21 @@ export const Contact = () => {
       <ul className={styles.links}>
         <li className={styles.link}>
           <img src={getImageUrl("contact/emailIcon.png")} alt="Email icon" />
-          <a href="mailto:lovelypandit58@gmail.com">lovelypandit58@gmail.com</a>
+          <a href="mailto:ulovely0870@gmail.com">ulovely0870@gmail.com</a>
         </li>
         <li className={styles.link}>
           <img
             src={getImageUrl("contact/linkedinIcon.png")}
             alt="LinkedIn icon"
           />
-          <a href="https://www.linkedin.com/in/lovely-pandit-a8b557321/">linkedin.com/Lovely Pandit</a>
+          <a href="www.linkedin.com/in/lovely-sharma-a8b557321">linkedin.com/Lovely sharma</a>
         </li>
         <li className={styles.link}>
           <img src={getImageUrl("contact/githubIcon.png")} alt="Github icon" />
-          <a href="https://github.com/Lovelypandit0">github.com/Lovelypandit0</a>
+          <a href="https://github.com/repos?q=owner%3A%40me">github.com/0Lovely0</a>
         </li>
       </ul>
     </footer>
   );
 };
-export default Contact;
+export default contact;

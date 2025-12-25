@@ -1,26 +1,26 @@
 [
   {
-    "title": " Todo App",
-    "imageSrc": "project/todo.png",
-    "description": "This is a project made to learn the core jAVAscipt and its a complete todo application that is also connected with signup and login page",
-    "skills": ["HTML", "CSS", "Javascript"],
+    "title": "Warehouse Throughput Dashboard",
+    "imageSrc": "project/warehouse.png",
+    "description": "Designed and developed a responsive WMS throughput dashboard to monitor GRN, Putaway, Picking, and overall warehouse efficiency. Built interactive charts and data tables using React, Next.js, Recharts, and Tailwind CSS, with a Node.js backend for real-time data handling.",
+    "skills": ["HTML", "CSS", "Javascript", "React", "Recharts"],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   },
 
   {
-    "title": "Portfolio",
-    "imageSrc": "project/portfolio.png",
-    "description": "This is a project made to learn the React Components, ContextApi and Props etc. This project define me as a developer that what skills I actually have",
-    "skills": ["HTML-5", "CSS", "React"],
+    "title": "E-commerce Platform",
+    "imageSrc": "project/ecommerce.png",
+    "description": "Developed a full-stack e-commerce web application for ladies’ clothing including suits, sarees, blouses, and kurtas. Built a modern, responsive frontend using Next.js, React, Tailwind CSS, and Framer Motion, with features like product listing, filters, cart management, and order confirmation. Implemented a Node.js + Express backend with MySQL,",
+    "skills": ["HTML-5", "CSS", "Next,jst","Node.js", "MySQL"],
     "demo": "https://www.example.com",
-    "source": "https://www.github.com"
+    "source": "https://github.com/Lovelypandit0/portfolio"
   },
   {
-    "title": "Node and Express.js",
+    "title": "Mini-airbnb",
     "imageSrc": "project/home.png",
-    "description": "This is a project made to learn the core concepts of Node.js and Express.js. In this website the users can post their own houses as a rent for tourists",
-    "skills": ["Express", "Node"],
+    "description": "Build a mini airbnb application in which you can simply add homes for rents and the user can watch the homes and Accommodations.This is a very simple project that shows you the basic understanding of node.js that how can we add html and css by using node.js",
+    "skills": ["Node.js"],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   }

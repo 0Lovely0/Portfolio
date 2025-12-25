@@ -1,11 +1,11 @@
 import React from "react";
 
-import styles from "./Experience.module.css";
+import styles from "./experience.module.css";
 import skills from "./Data/skills.json";
 import history from "./Data/history.json";
 import getImageUrl  from "../utils";
 
- const Experience = () => {
+ const experience = () => {
   return (
     <section className={styles.container} id="experience">
       <h2 className={styles.title}>Experience</h2>
@@ -48,4 +48,4 @@ import getImageUrl  from "../utils";
   );
 };
 
-export default Experience;
+export default experience;

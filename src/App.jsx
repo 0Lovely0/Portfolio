@@ -1,20 +1,20 @@
 
 import styles from "./App.module.css";
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import About from "./components/About"
-import Experience from "./components/Experience";
-import Project from "./components/projects";
-import Contact from "./components/Contact";
+import navbar from "./components/navbar";
+import hero from "./components/hero";
+import about from "./components/about"
+import experience from "./components/experience";
+import project from "./components/projects";
+import contact from "./components/contact";
 function App() {
   return(
     <div className={styles.App}>
-      <Navbar></Navbar>
-      <Hero></Hero>
-      <About></About>
-      <Experience></Experience>
-      <Project></Project>
-      <Contact></Contact>
+      <navbar></navbar>
+      <hero></hero>
+      <about></about>
+      <experience></experience>
+      <project></project>
+      <contact></contact>
       </div>
   )
 }
