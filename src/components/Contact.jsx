@@ -1,6 +1,6 @@
 import styles from "./contact.module.css";
 import getImageUrl from "../utils";
-export const contact = () => {
+export const Contact = () => {
   return (
     <footer id="Contact" className={styles.container} >
       <div className={styles.text}>
@@ -27,4 +27,4 @@ export const contact = () => {
     </footer>
   );
 };
-export default contact;
+export default Contact;

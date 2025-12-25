@@ -1,6 +1,6 @@
 import getImageUrl from "../utils";
 import styles from "./about.module.css";
-const about = () => {
+const About = () => {
   return (
     <>
       <section className={styles.container} id="About">
@@ -56,4 +56,4 @@ const about = () => {
     </>
   );
 };
-export default about;
+export default About;

@@ -5,7 +5,7 @@ import skills from "./Data/skills.json";
 import history from "./Data/history.json";
 import getImageUrl  from "../utils";
 
- const experience = () => {
+ const Experience = () => {
   return (
     <section className={styles.container} id="experience">
       <h2 className={styles.title}>Experience</h2>
@@ -48,4 +48,4 @@ import getImageUrl  from "../utils";
   );
 };
 
-export default experience;
+export default Experience;

@@ -2,7 +2,7 @@ import React from "react";
 import getImageUrl from "../utils";
 import styles from "./hero.module.css";
 
-const Hero = () => { // Capitalized
+const Hero = () => { 
   return (
     <section className={styles.container}>
       <div className={styles.content}>
@@ -23,7 +23,6 @@ const Hero = () => { // Capitalized
         src={getImageUrl("hero/love.png")}
         alt="my image"
       />
-      {/* Ensure these match your .module.css names (e.g., topBlur vs topblur) */}
       <div className={styles.topblur}></div>
       <div className={styles.bottomblur}></div>
     </section>
